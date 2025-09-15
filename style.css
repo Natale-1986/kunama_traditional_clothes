@@ -1,0 +1,247 @@
+body {
+      margin: 10px;
+      padding: 10px;
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+      background-color: rgb(185, 228, 231);
+      margin: 0;
+}
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #333;
+    padding: 10px 20px;
+    border-radius: 12px 0 0 0;
+    margin: -10px;
+}
+
+.logo {
+    width: 80px;
+    height: auto;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+    color: #e91e63;
+}
+
+.kunama {
+    text-align: left;
+    padding: 10px;
+    margin: 10px;
+}
+
+.natale {
+    text-align: center;
+    color: #e91e63;
+    text-underline-offset: 8px;
+}
+
+.product-grid {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 40px 20px;
+    gap: 20px;
+
+}
+
+.product {
+    background-color: #fff;
+    padding: 20px;
+    text-align: center;
+    width: 300px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.product img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px 50px 10px 50px;
+}
+
+.product img:hover {
+        transform: scale(1.1);
+}
+
+.product h2 {
+    margin: 15px;
+    font-size: 20px;
+}
+
+.product p {
+    font-size: 14px;
+    color: #555;
+}
+
+.product h5 {
+    font-size: 18px;
+    color: #e91e63;
+    margin-top: 10px;
+}
+
+footer {
+    text-align: center;
+    background-color: #333;
+    color: white;
+}
+
+footer .icon {
+  width: 30px;        /* size of icon */
+  height: 30px;
+  margin: 0 10px;     /* space between icons */
+  transition: transform 0.3s, opacity 0.3s; /* smooth hover */
+}
+
+footer .icon:hover {
+  transform: scale(1.2);  /* zoom effect */
+  opacity: 0.8;           /* slightly transparent */
+  cursor: pointer;
+}
+
+.line {
+    border: none;
+    height: 4px;
+    background-color: #e91e63;
+    width: 60%;
+    margin: 5px auto;
+    border-radius: 2px 4px 6px 8px;
+}
+
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    width: 700px;
+    margin: 20px automax-;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 0 6px 6px 0;
+    overflow: hidden;
+    border-color: #e91e63;
+}
+
+.search-bar input {
+    border: none;
+    padding: 11px;
+    outline: none;
+    flex: 1;
+    font-size: 16px;
+}
+
+.search-bar button {
+    background: #e91e63;
+    border: none;
+    padding: 12px 15px;
+    color: white;
+    font-size: 10px;
+    cursor: pointer;
+}
+
+.search-bar button:hover {
+    background: #e91e63;
+}
+
+
+/* From Uiverse.io by david-mohseni */ 
+.wrapper {
+  display: inline-flex;
+  list-style: none;
+  height: 120px;
+  width: 100%;
+  padding-top: 40px;
+  font-family: "Poppins", sans-serif;
+  justify-content: center;
+}
+
+.wrapper .icon {
+  position: relative;
+  background: #fff;
+  border-radius: 50%;
+  margin: 10px;
+  width: 50px;
+  height: 50px;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.wrapper .tooltip {
+  position: absolute;
+  top: 0;
+  font-size: 14px;
+  background: #fff;
+  color: #fff;
+  padding: 5px 8px;
+  border-radius: 5px;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.wrapper .tooltip::before {
+  position: absolute;
+  content: "";
+  height: 8px;
+  width: 8px;
+  background: #fff;
+  bottom: -3px;
+  left: 50%;
+  transform: translate(-50%) rotate(45deg);
+  transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.wrapper .icon:hover .tooltip {
+  top: -45px;
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.wrapper .icon:hover span,
+.wrapper .icon:hover .tooltip {
+  text-shadow: 0px -1px 0px rgba(0, 0, 0, 0.1);
+}
+
+.wrapper .facebook:hover,
+.wrapper .facebook:hover .tooltip,
+.wrapper .facebook:hover .tooltip::before {
+  background: #1877f2;
+  color: #fff;
+}
+
+.wrapper .YouTube:hover,
+.wrapper .YouTube:hover .tooltip,
+.wrapper .YouTube:hover .tooltip::before {
+  background: #d4072c;
+  color: #fff;
+}
+
+.wrapper .instagram:hover,
+.wrapper .instagram:hover .tooltip,
+.wrapper .instagram:hover .tooltip::before {
+  background: #e4405f;
+  color: #fff;
+}
+
+
+
