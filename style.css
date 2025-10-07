@@ -1,8 +1,10 @@
+
+
 body {
-      margin: 10px;
+      
       padding: 10px;
       font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-      background-color: rgb(185, 228, 231);
+     background-color: #fff;
       margin: 0;
 }
 .navbar {
@@ -54,39 +56,52 @@ body {
     justify-content: space-around;
     flex-wrap: wrap;
     padding: 40px 20px;
-    gap: 20px;
-
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.30), 0 11px 8px rgba(0, 0, 0, 0.22);
+   
+    background-color: #fff;
 }
 
 .product {
     background-color: #fff;
-    padding: 20px;
     text-align: center;
     width: 300px;
     border-radius: 12px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.30), 0 11px 8px rgba(0, 0, 0, 0.22);
+    transition-duration: 1s;
+      
+    
 }
 
 .product img {
     width: 100%;
     height: auto;
-    border-radius: 10px 50px 10px 50px;
+    margin: 0;
+    display: block;
+    box-sizing: border-box;
+    
+     
 }
 
 .product img:hover {
         transform: scale(1.1);
-}
 
+}
+        *
+.product:hover {
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.30), 0 11px 8px rgba(0, 0, 0, 0.22);
+  width: 270px;
+}
 .product h2 {
     margin: 15px;
     font-size: 20px;
 }
 
 .product p {
-    font-size: 14px;
-    color: #555;
+   font-family: sans-serif;
+   padding: 0px 10px 10px 10px;
+   text-align: center;
 }
-
+ 
 .product h5 {
     font-size: 18px;
     color: #e91e63;
@@ -103,7 +118,7 @@ footer .icon {
   width: 30px;        /* size of icon */
   height: 30px;
   margin: 0 10px;     /* space between icons */
-  transition: transform 0.3s, opacity 0.3s; /* smooth hover */
+  transition: transform 0.3s, opacity 0.3s; /* smooth hover 
 }
 
 footer .icon:hover {
@@ -156,92 +171,126 @@ footer .icon:hover {
 }
 
 
-/* From Uiverse.io by david-mohseni */ 
-.wrapper {
-  display: inline-flex;
-  list-style: none;
-  height: 120px;
-  width: 100%;
-  padding-top: 40px;
-  font-family: "Poppins", sans-serif;
-  justify-content: center;
+
+
+.footer-links a:hover {
+  color: #e91e63;
+  text-decoration: underline;
 }
 
-.wrapper .icon {
-  position: relative;
-  background: #fff;
-  border-radius: 50%;
-  margin: 10px;
-  width: 50px;
-  height: 50px;
-  font-size: 18px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-direction: column;
-  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+.price {
+  font-size: 20px;
+  font-weight: bold;
+  color: #e91e63;
+}
+.price:hover {
   cursor: pointer;
-  transition: all 0.2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
 }
 
-.wrapper .tooltip {
-  position: absolute;
-  top: 0;
+
+
+
+.add-to-cart {
+  display: inline-block;
+  padding: 10px 15px;
+  margin-top: 10px;
+  background-color: #e91e63;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.add-to-cart:hover {
+  background-color: #c2185b;
+  transform: translateY(-2px);
+}
+
+
+
+
+
+/* the second copy */
+/* CSS */
+.footer {
+  background-color: #222;
+  color: #eee;
+  font-family: Arial, sans-serif;
+  padding: 30px 20px;
+}
+
+.footer a {
+  color: #eee;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer a:hover {
+  color: #e91e63;
+}
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-about, .footer-links, .footer-contact {
+  flex: 1;
+  min-width: 220px;
+}
+
+.footer h3 {
+  color: #e91e63;
+  margin-bottom: 10px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin: 6px 0;
+}
+
+.footer-contact address {
+  font-style: normal;
+  line-height: 1.6;
+}
+
+.footer-social a {
+  margin-right: 10px;
+}
+
+.footer hr {
+  border: none;
+  height: 2px;
+  background-color: #e91e63;
+  margin: 20px 0;
+}
+
+.footer-bottom {
+  text-align: center;
   font-size: 14px;
-  background: #fff;
-  color: #fff;
-  padding: 5px 8px;
-  border-radius: 5px;
-  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
-  opacity: 0;
-  pointer-events: none;
-  transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  color: #ccc;
 }
 
-.wrapper .tooltip::before {
-  position: absolute;
-  content: "";
-  height: 8px;
-  width: 8px;
-  background: #fff;
-  bottom: -3px;
-  left: 50%;
-  transform: translate(-50%) rotate(45deg);
-  transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
-}
-
-.wrapper .icon:hover .tooltip {
-  top: -45px;
-  opacity: 1;
-  visibility: visible;
-  pointer-events: auto;
-}
-
-.wrapper .icon:hover span,
-.wrapper .icon:hover .tooltip {
-  text-shadow: 0px -1px 0px rgba(0, 0, 0, 0.1);
-}
-
-.wrapper .facebook:hover,
-.wrapper .facebook:hover .tooltip,
-.wrapper .facebook:hover .tooltip::before {
-  background: #1877f2;
-  color: #fff;
-}
-
-.wrapper .YouTube:hover,
-.wrapper .YouTube:hover .tooltip,
-.wrapper .YouTube:hover .tooltip::before {
-  background: #d4072c;
-  color: #fff;
-}
-
-.wrapper .instagram:hover,
-.wrapper .instagram:hover .tooltip,
-.wrapper .instagram:hover .tooltip::before {
-  background: #e4405f;
-  color: #fff;
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-top {
+    flex-direction: column;
+  }
 }
 
 
 
+
+
+/*natale idris bekit*/
+/* ========== Variables & Reset ========== */
